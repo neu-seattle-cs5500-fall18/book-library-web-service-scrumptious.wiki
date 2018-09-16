@@ -2,8 +2,8 @@
 ## Items need to be developed:
 REST server to accept JSON object
 <br>To be written in Python
-<br>Python to import MySQL API
-<br>Database - MySQL
+<br>Python to import Postgres API. Instructions [here](https://wiki.python.org/moin/UsingDbApiWithPostgres#psycopg2)
+<br>Database - Postgres. Postgres python interface info [here](https://www.postgresql.org/docs/7.3/static/pygresql.html)
 <br>
 ## Functionality needed:
 Add, remove update books in library
