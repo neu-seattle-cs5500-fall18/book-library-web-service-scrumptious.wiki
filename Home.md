@@ -1,2 +1,2 @@
 SCRUMptious API
-The answer to your book collection.
+The API to handle to your book collection management.
