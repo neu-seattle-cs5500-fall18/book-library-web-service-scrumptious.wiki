@@ -1,1 +1,1 @@
-## Initial design docs and ideas go here.
+Initial design docs and ideas go here.
