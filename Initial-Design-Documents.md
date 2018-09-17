@@ -14,7 +14,7 @@ The API accepts JSON objects with standard HTTP requests.
 * Users
 * Book_Collections
 
-## Data Fields
+## Resource Attributes
 ### Books
 * Book_ID - ???
 * Author_First_Name - String
