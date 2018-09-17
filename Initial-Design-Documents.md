@@ -12,7 +12,7 @@ The API accepts JSON objects with standard HTTP requests.
 ## Resources
 * Books
 * Users
-* Collections
+* Book_Collections
 
 ## Data Fields
 ### Books
@@ -30,7 +30,7 @@ The API accepts JSON objects with standard HTTP requests.
 * User_ID - ???
 * User_First_Name - String
 * User_Last_Name - String
-### Collections
+### Book_Collections
 * Collection_ID - ???
 
 
