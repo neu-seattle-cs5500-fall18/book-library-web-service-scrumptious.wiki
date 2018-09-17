@@ -24,7 +24,7 @@ Add, remove update books in library
 ## Goals for week 1:
 Each team member to orient to Python and how to implement Database API
 ## Resources:
-<br>Python to import Postgres API. Instructions [here](https://wiki.python.org/moin/UsingDbApiWithPostgres#psycopg2)
+Python to import Postgres API. Instructions [here](https://wiki.python.org/moin/UsingDbApiWithPostgres#psycopg2)
 <br>Database - Postgres. Postgres python interface info [here](https://www.postgresql.org/docs/7.3/static/pygresql.html)
 <br>API design guidance [here](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design)
 <br> Open API initiative [here](https://www.openapis.org/)
