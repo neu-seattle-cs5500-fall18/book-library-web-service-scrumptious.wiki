@@ -5,6 +5,7 @@ Web API for a book catalogue system.
 <br>To be written in Python
 <br>Python to import Postgres API. Instructions [here](https://wiki.python.org/moin/UsingDbApiWithPostgres#psycopg2)
 <br>Database - Postgres. Postgres python interface info [here](https://www.postgresql.org/docs/7.3/static/pygresql.html)
+<br>API design guidance [here](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design)
 <br>
 ## Functionality needed:
 Add, remove update books in library
