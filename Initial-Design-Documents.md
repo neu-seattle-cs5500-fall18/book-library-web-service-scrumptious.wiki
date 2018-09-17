@@ -12,12 +12,25 @@ The API accepts JSON objects with standard HTTP requests.
 ## Resources
 * Books
 * Users
+* Collections
 
 ## Data Fields
 ### Books
-* BookID - ???
-* AuthorFirstName - String
-* AuthorLastName - String
-* BookTitle - String
-* 
+* Book_ID - ???
+* Author_First_Name - String
+* Author_Last_Name - String
+* Book_Title - String
+* Publish_Date - Date
+* Genre - ???
+* Subject - ???
+* Loaned_Out - Boolean
+* Borrower - User_ID
+* Book_Notes - String
 ### Users
+* User_ID - ???
+* User_First_Name - String
+* User_Last_Name - String
+### Collections
+* Collection_ID - ???
+
+
