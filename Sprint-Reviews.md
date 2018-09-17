@@ -6,11 +6,6 @@ Web API for a book catalogue system.
 <br>Mapping layer between Web API and database.
 <br>Constructor for JSON objects.
 <br>API handles querying db for relevant info, rather than query happening on client side.
-<br>Python to import Postgres API. Instructions [here](https://wiki.python.org/moin/UsingDbApiWithPostgres#psycopg2)
-<br>Database - Postgres. Postgres python interface info [here](https://www.postgresql.org/docs/7.3/static/pygresql.html)
-<br>API design guidance [here](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design)
-<br> Open API initiative [here](https://www.openapis.org/)
-<br>
 ## Backburner Features:
 Max number of objects to return at given time, mitigate denial of service attacks
 <br>field to return for each item, reduce system burden
@@ -28,5 +23,11 @@ Add, remove update books in library
 <br>Query loaned out books
 ## Goals for week 1:
 Each team member to orient to Python and how to implement Database API
+## Resources:
+<br>Python to import Postgres API. Instructions [here](https://wiki.python.org/moin/UsingDbApiWithPostgres#psycopg2)
+<br>Database - Postgres. Postgres python interface info [here](https://www.postgresql.org/docs/7.3/static/pygresql.html)
+<br>API design guidance [here](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design)
+<br> Open API initiative [here](https://www.openapis.org/)
+<br>
 
 
