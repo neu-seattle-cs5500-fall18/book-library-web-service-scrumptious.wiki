@@ -13,16 +13,22 @@ Team SCRUMptious is launching a book library management system! It allows the us
 ## FAQ
 
 Q: Can I remind someone who’s borrowed a book about its due date?
+<br>
 A: Not to worry! Our system will automatically send reminders of upcoming due dates to anyone who has a book checked out so that there is no need for you to track them yourself.
 
 Q: Is there a way I can create lists or groupings of particular books?
+<br>
 A: Yes! Our site has the functionality for you to create any type of list of books you want among the titles in our database.
 
 Q: Can I search for specific books if I don’t know the title or author name?
+
+<br>
 A: Absolutely! You have the ability to search by genre and publication date as well, and our search engine can even handle combinations of available search methods!
 
 Q: Can I view which books are currently checked out and if any are overdue?
+<br>
 A: Of course you can! Our site makes it easy to navigate to checked out and overdue items.
 
 Q: Is there a way for me to note if a book is damaged or has any noteworthy features?
+<br>
 A: Yup! You can create and update notes on any book in you collection.
