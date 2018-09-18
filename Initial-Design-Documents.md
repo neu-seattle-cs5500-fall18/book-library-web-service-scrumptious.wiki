@@ -55,7 +55,6 @@ The consumer of the API will need to be able to:
 * Will there be multiple users, concurrency issues?
 * Do users get multiple books to check out?
 * What is a notification?/reminder?  is it an email?
-* 
 
 
 
