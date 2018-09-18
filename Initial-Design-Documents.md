@@ -1,5 +1,6 @@
 The SCRUMptious Book Catalogue API is a RESTful web API allowing the client to interact with a catalogue of books, query based on book field as well as maintain users who wish to borrow books.
 The API accepts JSON objects with standard HTTP requests.
+The book catalogue API can interact with Postgres server/ database that has the required fields.
 
 ## Technologies to be used:
 The API will be built using Python.
@@ -53,6 +54,8 @@ The consumer of the API will need to be able to:
 * Will API accept database from customer?  Or is the database/server implicit in its implementation?
 * Will there be multiple users, concurrency issues?
 * Do users get multiple books to check out?
+* What is a notification?/reminder?  is it an email?
+* 
 
 
 
