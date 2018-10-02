@@ -33,21 +33,22 @@ The consumer of the API will need to be able to:
 
 ## Resource Attributes
 ### Books
-* Book_ID - ???
+* Book_ID - Integer
 * Author_First_Name - String
 * Author_Last_Name - String
 * Book_Title - String
 * Publish_Date - Date
-* Genre - ???
-* Subject - ???
+* Genre - Enum
+* Subject - Enum
 * Loaned_Out - Boolean
 ### Users
-* User_ID - ???
+* User_ID - String
 * User_First_Name - String
 * User_Last_Name - String
 ### Book_Collections
 * Collection_ID - Integer
 * Collection_Name - String
+* Book_ID - Integer
 ### Book_Notes
 * Note_ID - Integer
 * Book (foreign key (Book_Title, Author_First_Name, Author_Last_Name))
