@@ -45,9 +45,12 @@ The consumer of the API will need to be able to:
 * User_ID - String
 * User_First_Name - String
 * User_Last_Name - String
+### Collection_Names
+* Collection_ID
+* Collection_Name (String, Unique)
 ### Book_Collections
+* ID
 * Collection_ID - Integer
-* Collection_Name - String
 * Book_ID - Integer
 ### Book_Notes
 * Note_ID - Integer
