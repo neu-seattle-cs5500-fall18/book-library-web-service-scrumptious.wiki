@@ -61,7 +61,7 @@ The consumer of the API will need to be able to:
 * Due_Date - DateTime
 ## Questions
 * Will API accept database from customer?  Or is the database/server implicit in its implementation?
-* Will there be multiple users, concurrency issues?
+* Will there be multiple users, concurrency issues? Admin versus borrower status?
 * Will there be copies of the same book?
 * Do users get multiple books to check out?
 * Are notes for a book, or for instances of the book (i.e. this copy is damaged?)
