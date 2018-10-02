@@ -67,6 +67,7 @@ The consumer of the API will need to be able to:
 * Are notes for a book, or for instances of the book (i.e. this copy is damaged?)
 * Will there be records with multiple authorship?
 * What is a notification?/reminder?  is it an email?
+* is checkout a specific functionality of api, or does client need the ability to access?
 
 
 
