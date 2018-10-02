@@ -41,14 +41,13 @@ The consumer of the API will need to be able to:
 * Genre - ???
 * Subject - ???
 * Loaned_Out - Boolean
-* Borrower - User_ID
-* Due Date - Date
 ### Users
 * User_ID - ???
 * User_First_Name - String
 * User_Last_Name - String
 ### Book_Collections
-* Collection_ID - ???
+* Collection_ID - Integer
+* Collection_Name - String
 ### Book_Notes
 * Note_ID - Integer
 * Book (foreign key (Book_Title, Author_First_Name, Author_Last_Name))
