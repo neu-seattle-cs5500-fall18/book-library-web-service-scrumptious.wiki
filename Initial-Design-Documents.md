@@ -42,14 +42,22 @@ The consumer of the API will need to be able to:
 * Subject - ???
 * Loaned_Out - Boolean
 * Borrower - User_ID
-* Book_Notes - String
 ### Users
 * User_ID - ???
 * User_First_Name - String
 * User_Last_Name - String
 ### Book_Collections
 * Collection_ID - ???
-
+### Book_Notes
+* Note_ID - Integer
+* Book (foreign key (Book_Title, Author_First_Name, Author_Last_Name))
+* Note - String
+### Check_Outs
+* checkout_ID
+* User_ID (Foreign Key)
+* Book_ID (Foreign Key)
+* Checkout_Date - DateTime
+* Due_Date - DateTime
 ## Questions
 * Will API accept database from customer?  Or is the database/server implicit in its implementation?
 * Will there be multiple users, concurrency issues?
