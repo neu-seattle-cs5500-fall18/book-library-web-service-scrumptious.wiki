@@ -42,6 +42,7 @@ The consumer of the API will need to be able to:
 * Subject - ???
 * Loaned_Out - Boolean
 * Borrower - User_ID
+* Due Date - Date
 ### Users
 * User_ID - ???
 * User_First_Name - String
