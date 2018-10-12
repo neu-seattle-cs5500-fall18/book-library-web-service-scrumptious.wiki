@@ -13,4 +13,5 @@
 * Divide tasks into smaller chunks for sprint period.
 
 
-
+**Sprint Retrospective 3: 10/12/18**
+This week we got a better understanding of our API functionality and worked on ﻿﻿﻿﻿﻿﻿﻿revising ﻿our API design and documentation. We got familiar with Flask RESTPlus for API documentation and got it working with our endpoints. We modified our endpoints based on information from lecture to be books/, users/, and checkouts/. ﻿﻿﻿﻿﻿Our biggest struggles revolved around understanding API design and implementation, and also with trying to create intermediate products without a complete understanding of how everything interacts overall. We think we'll improve at being able to understand how to divvy up the work this next week. We plan to start implementing tests to ensure that we're returning the expected status codes. Overall, we are continuing to refine our understanding of the API design process each week and are progressing in a manner with which we are satisfied.
