@@ -92,3 +92,5 @@ The structure and key names of a valid JSON object are handled via models, which
 ## JSON Models
 In order to take the guesswork out of what information should be sent or received in a JSON, the library web-service enforces JSON object integrity through the use of models. Models can be found in the API Swagger documentation. Models define the valid JSON structures which the API will either accept in the body of an HTTP request, or will return in the body of the system's response.  
 By default all field elements defined in the model are required, so an HTTP request with a JSON that does not adhere to the Model specifications will return an error.
+
+## Querying Books
