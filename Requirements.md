@@ -27,16 +27,19 @@ The original specification for the library web service was that a user could:
 
 ## User Manual
 The SCRUMptious web service API follows the swagger specification for documentation.  
-Complete API documentation can be found here:
+The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)
 
 The Webservice uses the following resources upon which to make restful API calls:
 1. books (/books)
 2. checkouts (/checkouts)
 3. users (/users)
 
-The webservice strives to have a consistent and intuitive url structure
+Each being the entry point for an HTTP request to make changes to the library's records.
+
+The web service strives to have a consistent and intuitive url structure
 where a resource is named and is followed by the identifier of a member of that resource that will be affected by the CRUD command.  
 For Example:
+
 Calling PUT on /books/{book_id}, where /books is the resource that contains the item to be updated, /{book_id} is a member of the books resource that will be impacted by the PUT command.
 
 Similarly, calling DELETE on /books/{book_id} follows the same logic: /books is the resource that contains the item to be deleted, /{book_id} is the item that should be deleted from books.
