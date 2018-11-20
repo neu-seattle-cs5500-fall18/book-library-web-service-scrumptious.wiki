@@ -55,8 +55,24 @@ Calling PUT on /books/{book_id}, where /books is the resource that contains the 
 Similarly, calling DELETE on /books/{book_id} follows the same logic: /books is the resource that contains the item to be deleted, /{book_id} is the item that should be deleted from books.
 
 This extends to more complex URL structures, for example:
-Calling PUT on /books/{book_id}/notes/{note_title}
+Calling PUT on /books/{book_id}/notes/{note_title} would look like this:
+
+https://library-web-service/books/10/notes/Inspirational
+
 In the above example, we want to edit a specific note about a book.  Therefore we visit the /books resource, identify /{book_id} of the book to be changed, visit the /notes of that book and lastly edit the note by its identifier: /{note_title}.
 
+## Editing record information with JSON objects
+Records can be edited via a PUT HTTP request that includes a valid JSON object in the request body.  The JSON object includes the information to be amended in a given resource. In this case the URL syntax is the same as outlined previously, and the HTTP request will include a JSON object.
+
+Going back to our example from above.
+Calling PUT on https://library-web-service/books/10/notes/Inspirational
+would also include the following JSON in the request body:
+{"note_title":"Inspirational",
+"note":"Updating this note about a great book"
+}
+
+The structure and name keys of a valid JSON are handled via models, which are defined in the API.
+
 ## Models
-The web-service Swagger documentation also includes a section for models. Models are the valid JSON models which the API can either accepts in the body of an HTTP request, or the body of the system's response a user can expect to receive.
+In order to take the guesswork out of what information should be sent or received in a JSON, the library web service enforces JSON integrity through the use of models. Models can be found in the API Swagger documentation. Models define the valid JSON structures which the API will either accept in the body of an HTTP request, or will return in the body of the system's response.  
+By default all field elements defined in the model are required, so an HTTP request with a JSON that does not adhere to the Model specifications will return an error.
