@@ -26,22 +26,37 @@ The original specification for the library web service was that a user could:
 2. Ability to add, remove or update individuals who borrow books.
 
 ## User Manual
-The SCRUMptious web service API follows the swagger specification for documentation.  
-The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)
+The SCRUMptious libarary web service is a REST-ful service that allows users to interact with the underlying library information via HTTP methods. The SCRUMptious web service follows the Swagger specification for API documentation. The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)
 
+## Resources:
 The Webservice uses the following resources upon which to make restful API calls:
 1. books (/books)
 2. checkouts (/checkouts)
 3. users (/users)
 
-Each being the entry point for an HTTP request to make changes to the library's records.
+Each resource is the entry point for an HTTP request to make changes to the library's records.
 
-The web service strives to have a consistent and intuitive url structure
+## Allowed HTTP Methods:
+Only the following HTTP request methods can be performed on the library web-service's resources.
+1. GET
+2. POST
+3. PUT
+4. DELETE
+Not all resources will accept all of these methods, consult the API for which methods can be performed on a given resource.
+
+## URL structure
+The web service strives to have a consistent and intuitive URL structure
 where a resource is named and is followed by the identifier of a member of that resource that will be affected by the CRUD command.  
+
 For Example:
 
 Calling PUT on /books/{book_id}, where /books is the resource that contains the item to be updated, /{book_id} is a member of the books resource that will be impacted by the PUT command.
 
 Similarly, calling DELETE on /books/{book_id} follows the same logic: /books is the resource that contains the item to be deleted, /{book_id} is the item that should be deleted from books.
 
+This extends to more complex URL structures, for example:
+Calling PUT on /books/{book_id}/notes/{note_title}
+In the above example, we want to edit a specific note about a book.  Therefore we visit the /books resource, identify /{book_id} of the book to be changed, visit the /notes of that book and lastly edit the note by its identifier: /{note_title}.
+
+## Models
 The web-service Swagger documentation also includes a section for models. Models are the valid JSON models which the API can either accepts in the body of an HTTP request, or the body of the system's response a user can expect to receive.
