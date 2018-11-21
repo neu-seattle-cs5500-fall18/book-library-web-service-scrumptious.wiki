@@ -1,9 +1,10 @@
 # Requirements
-## Background:
-The SCRUMptious library web-service is a solution to the problem of maintaining a large collection books through providing a limited API that accepts HTTP requests to manage the underlying records.  With this API, developers can easily create a front-end to interact with the API in order to maintain the book records, as well as track the lending of books to individuals and the due dates of those loans.
+## Overview:
+The SCRUMptious library web-service is a solution to the problem of maintaining a large collection books through providing clients with an API that accepts basic HTTP requests to manage the underlying records.  With this API, developers can easily create a front-end to interact with the API in order to maintain the book records, as well as track the lending of books to individuals and the due dates of those loans.
+Similar systems most likely already exist, for example for public library systems.  Ours is a scaled-down service that would likely be used by an individual who wants to track their books and loan them out.
   
 ## Specification:
-The original specification for the library web service was that a user could:
+The original specifications for the library web-service was that a user could:
 1. Add, remove, and update books in a library.
 2. Find books by a particular author.
 3. Find all books published in a given date range.
@@ -21,13 +22,15 @@ The original specification for the library web service was that a user could:
 3. Books can have multiple notes attached to them.
 4. There is no limit to the number of books an individual can check out.
 5. Only one user is interacting with the web-service.
+6. Books can have only one Genre and One subject, however the user is free to enter whatever value for either of these.
 
 ## Additional Functionality:
-Based on the above assumptions, the SCRUMptious library web-service also includes the following functionality not specified in the original problem statement.
+Based on the above assumptions, the SCRUMptious library web-service also includes the following functionality not specified in the original problem statement:
 1. Functionality to add, remove or update copies of books.
-2. Ability to add, remove or update individuals who borrow books.
+2. Ability to add, remove or update individuals who borrow books. 
 
 # User Manual
+Below is an overview of the basic functionality of the library web-service.  The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)<br>
 The SCRUMptious library web-service is a RESTful API that allows users to interact with the underlying library implementation through HTTP requests. The API follows the Swagger specification for API documentation. The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)
 
 ## Resources:
