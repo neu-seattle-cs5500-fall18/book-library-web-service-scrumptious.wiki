@@ -30,8 +30,8 @@ Based on the above assumptions, the SCRUMptious library web-service also include
 2. Ability to add, remove or update individuals who borrow books. 
 
 # User Manual
-Below is an overview of the basic functionality of the library web-service.  The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)<br>
-The SCRUMptious library web-service is a RESTful API that allows users to interact with the underlying library implementation through HTTP requests. The API follows the Swagger specification for API documentation. The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)
+The SCRUMptious library web-service is a RESTful API that allows users to interact with the underlying library implementation through HTTP requests. The API follows the Swagger specification for API documentation. 
+<br>The complete API documentation can be found [here.](https://library-webservice.herokuapp.com/)
 
 ## Resources:
 The web-service uses the following resources upon which to make restful HTTP requests:
@@ -47,6 +47,7 @@ Only the following HTTP request methods can be performed on the library web-serv
 2. POST
 3. PUT
 4. DELETE
+
 Not all resources will accept all of these methods, consult the API for which methods can be performed on a given resource.
 
 ## URL structure
@@ -55,17 +56,19 @@ The web service strives to have a consistent and intuitive URL structure where a
 For Example:
 Calling PUT on /books/{book_id} in order to update a book record.
 Where /books is the resource that contains the item to be updated, /{book_id} is a member of the books resource that will be impacted by the PUT command. So the actual URL would look like this:
-https://library-webservice.herokuapp.com/books/10
+
+library-webservice.herokuapp.com/books/10
 
 Similarly, calling DELETE on /books/{book_id} follows the same logic: /books is the resource that contains the item to be deleted, /{book_id} is the item that should be deleted from books. The actual URL would look like this:
-https://library-webservice.herokuapp.com/books/10
+
+library-webservice.herokuapp.com/books/10
 
 They both share the same URL, however the difference is in the HTTP request and its impact on the resource identified.
 
 This extends to more complex URL structures, for example:
 Calling PUT on /books/{book_id}/notes/{note_title} would look like this:
 
-https://library-web-service/books/10/notes/Inspirational
+library-web-service/books/10/notes/Inspirational
 
 In the above example, we want to edit a specific note about a book.  Therefore we visit the /books resource, identify /{book_id} of the book to be changed, visit the /notes of that book and lastly edit the note by its identifier: /{note_title}.
 
@@ -78,12 +81,15 @@ In the case of all URL routes for the library web-service, the url is only used 
 Records can created or edited via a POST or PUT request(respectively) that includes a valid JSON object in the request body.  
 Creating a new resource:
 because there is nothing with which to identify a new resource such as a book, the POST request is performed on the endpoint /books.  For Example:
-POST: https://library-webservice.herokuapp.com/books
+
+POST: library-webservice.herokuapp.com/books
+
 The body of the HTTP request will include a JSON object of the new book to be created in books.
 
 In the case of a PUT request the JSON object includes the information to be amended in a given resource. In this case the URL syntax is the same as outlined previously, so that we can identify the correct resource and the HTTP request will include a JSON object with the updated information.
 For example, calling PUT on: 
-https://library-webservice.herokuapp.com/books/10/notes/Inspirational
+
+library-webservice.herokuapp.com/books/10/notes/Inspirational
 
 The above URL identifies the book we want to edit and the title of the note we want to change.  With the resource identified, the HTTP request would also include the following JSON in the request body:
 {"note_title":"Inspirational",
