@@ -51,11 +51,13 @@ Only the following HTTP request methods can be performed on the library web-serv
 Not all resources will accept all of these methods, consult the API for which methods can be performed on a given resource.
 
 ## URL structure
-The web service strives to have a consistent and intuitive URL structure where a resource is named and is followed by the identifier of a member of that resource.  
+The web service strives to have a consistent and intuitive URL structure.  Therefore each URL follows the pattern where a resource is named and is followed by the identifier of a member of that resource.  
 
-For Example:
-Calling PUT on /books/{book_id} in order to update a book record.
-Where /books is the resource that contains the item to be updated, /{book_id} is a member of the books resource that will be impacted by the PUT command. So the actual URL would look like this:
+For example to get a specific book via an HTTP GET request the URL would be: 
+
+library-webservice.herokuapp.com/books/{book_id}
+
+Where /books is the resource that contains the item to be retrieved, /{book_id} is a member of the books resource that will be impacted by the GET request. So the actual URL to get, hypothetically, book id 10 would look like this:
 
 library-webservice.herokuapp.com/books/10
 
@@ -65,8 +67,11 @@ library-webservice.herokuapp.com/books/10
 
 They both share the same URL, however the difference is in the HTTP request and its impact on the resource identified.
 
-This extends to more complex URL structures, for example:
-Calling PUT on /books/{book_id}/notes/{note_title} would look like this:
+This extends to more complex URL structures. For example to update a book via a PUT request would look like this:
+ 
+library-web-service/books/{book_id}/notes/{note_title}
+
+So if one wanted to change the note entitled "Inspirational" for book record 10 in the collection the URL parameters would be as follows:
 
 library-web-service/books/10/notes/Inspirational
 
@@ -74,25 +79,30 @@ In the above example, we want to edit a specific note about a book.  Therefore w
 
 The URL in this example only identifies the resource that will be updated by the PUT request.  The actual contents of that PUT request are included in a JSON object in the body of the HTTP request.
 
-In the case of all URL routes for the library web-service, the url is only used to identify a resource. The URL itself does not contain the information needed to create or update a resource.
-
+In the case of all URL routes for the library web-service, the URL is only used to identify a resource. The URL itself does not contain the information needed to create or update a resource.
 
 ## Creating and Editing record information with JSON objects
-Records can created or edited via a POST or PUT request(respectively) that includes a valid JSON object in the request body.  
-Creating a new resource:
-because there is nothing with which to identify a new resource such as a book, the POST request is performed on the endpoint /books.  For Example:
+Records can created or edited via a POST or PUT request(respectively).  These requests must include a valid JSON object in the request body.  
+### Creating a new resource:
+because there is nothing with which to identify a new resource such as a book, the POST request is performed on the endpoint /books.  
 
-POST: library-webservice.herokuapp.com/books
+For Example by calling POST on:
+
+library-webservice.herokuapp.com/books
 
 The body of the HTTP request will include a JSON object of the new book to be created in books.
 
+### Editing Existing Records
 In the case of a PUT request the JSON object includes the information to be amended in a given resource. In this case the URL syntax is the same as outlined previously, so that we can identify the correct resource and the HTTP request will include a JSON object with the updated information.
+
 For example, calling PUT on: 
 
 library-webservice.herokuapp.com/books/10/notes/Inspirational
 
 The above URL identifies the book we want to edit and the title of the note we want to change.  With the resource identified, the HTTP request would also include the following JSON in the request body:
-{"note_title":"Inspirational",
+
+{
+"note_title":"Inspirational",
 "note":"Updating this note about a great book"
 }
 
@@ -103,3 +113,14 @@ In order to take the guesswork out of what information should be sent or receive
 By default all field elements defined in the model are required, so an HTTP request with a JSON that does not adhere to the Model specifications will return an error.
 
 ## Querying Books
+The /books endpoint is the only resource that allows query strings to be included, in order to facilitate the complex querying outlined in the system specifications.  The following are valid arguments to include in the query string. Any arguments do not match these are disregarded.
+
+### Valid Query Arguments
+* title : The title of the book to search for.
+* first_name : The first name of the author to search for.
+* last_name : The last name of the author to search for.
+* middle_name : The middle name of the author to search for.
+* publish_date_start : A lower bound for a publish date. Will return values greater than this date.
+* publish_date_end : An upper bound for a publish date.  Will return values less than this date.
+* subject : The subject of a book.
+* genre : The genre of a book.
