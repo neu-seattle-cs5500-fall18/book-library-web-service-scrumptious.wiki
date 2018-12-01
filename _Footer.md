@@ -10,3 +10,7 @@ As the project is scaled and number of users increase rapidly, the number of que
 ## Running the server large-scale
 
 Often, developers have experienced latency increase from deploying their local solution to a large-scale API. A workaround to fix this could be to pass in a "threaded=True" parameter in app.run(). This allows the system to allow all of its cores to be able to handle high load and parallel processing of data.
+
+## Many, many-to-many relationships in database
+
+The probability that our library contains multiple books that can be a part of multiple collections could result in a vast number of many-to-many relationships. Some developers have reported issues in response time being extended up to 1-2 minutes per request (about 12 - 24 times the usual response time) with SQLAlchemy in such situations.
