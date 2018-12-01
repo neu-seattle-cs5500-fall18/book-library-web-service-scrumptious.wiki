@@ -5,7 +5,7 @@ According to FlaskRESTPlus documentation, it provides the fields module and the 
 
 ## Number of queries and database storage
 
-As the project is scaled and number of users increase rapidly, the number of queries on books and collections may heavily affect system performance. Also, storing and managing a plethora of users will require a well-designed system. This is an important concern once our library web service is used large-scale.
+As the project is scaled and number of users increase rapidly, the number of queries on books and collections may heavily affect system performance. Also, storing and managing a plethora of users will require a well-designed system. This is an important concern once our library web service is used large-scale. A work around this could be to cache data. Caching data in the application allows us to reduce calls to database and save additional computation.
 
 ## Running the server large-scale
 
