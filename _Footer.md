@@ -6,3 +6,7 @@ According to FlaskRESTPlus documentation, it provides the fields module and the 
 ## Number of queries and database storage
 
 As the project is scaled and number of users increase rapidly, the number of queries on books and collections may heavily affect system performance. Also, storing and managing a plethora of users will require a well-designed system. This is an important concern once our library web service is used large-scale.
+
+## Running the server large-scale
+
+Often, developers have experienced latency increase from deploying their local solution to a large-scale API. A workaround to fix this could be to pass in a "threaded=True" parameter in app.run(). This allows the system to allow all of its cores to be able to handle high load and parallel processing of data.
