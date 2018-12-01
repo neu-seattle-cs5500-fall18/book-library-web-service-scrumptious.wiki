@@ -1,5 +1,8 @@
 # Possible performance issues with the system
 ## Data Formatting
 
-FlaskRESTPlus provides the fields module and the marshal_with() decorator which have fields that should not be specified in order. By default, fields order is not preserved as this has a performance drop effect. If one requires fields order
-preservation, they can pass an ordered=True parameter to some classes or function to force order preservation.
+According to FlaskRESTPlus documentation, it provides the fields module and the marshal_with() decorator which have fields that should not be specified in order. By default, fields order is not preserved as this has a performance drop effect. If one requires fields order preservation, they can pass an ordered=True parameter to some classes or function to force order preservation. This should be kept in mind while designing RESTPlus classes.
+
+## Number of queries and database storage
+
+As the project is scaled and number of users increase rapidly, the number of queries on books and collections may heavily affect system performance. Also, storing and managing a plethora of users will require a well-designed system. This is an important concern once our library web service is used large-scale.
