@@ -35,9 +35,9 @@ The SCRUMptious library web-service is a RESTful API that allows users to intera
 
 ## Resources:
 The web-service uses the following resources upon which to make restful HTTP requests:
-1. books (/books)
-2. checkouts (/checkouts)
-3. users (/users)
+1. books </books>
+2. checkouts </checkouts>
+3. users </users>
 
 Each resource is the entry point for an HTTP request to make changes to the library's records.
 
@@ -51,23 +51,20 @@ Only the following HTTP request methods can be performed on the library web-serv
 Not all resources will accept all of these methods, consult the API for which methods can be performed on a given resource.
 
 ## URL structure
-The web service strives to have a consistent and intuitive URL structure.  Therefore each URL follows the pattern where a resource is named and is followed by the identifier of a member of that resource.  
-
-For example to get a specific book via an HTTP GET request the URL would be: 
+The web-service strives to have a consistent and intuitive URL structure.  Therefore each URL follows a pattern where a resource is named and is followed by the identifier for a member of that resource.  For example, to get a specific book via an HTTP GET request the URL would be: 
 
 library-webservice.herokuapp.com/books/{book_id}
 
-Where /books is the resource that contains the item to be retrieved, /{book_id} is a member of the books resource that will be impacted by the GET request. So the actual URL to get, hypothetically, book id 10 would look like this:
+Where </books> is the end point that contains the resource to be retrieved, </{book_id}> is a member of the books resource that will be impacted by the GET request. So the actual URL to get, for example, book id number 10 would look like this:
 
 library-webservice.herokuapp.com/books/10
 
-Similarly, calling DELETE on /books/{book_id} follows the same logic: /books is the resource that contains the item to be deleted, /{book_id} is the item that should be deleted from books. The actual URL would look like this:
+Similarly, calling DELETE on /books/{book_id} follows the same logic: </books> is the resource that contains the item to be deleted, </{book_id}> is the item that should be deleted from books. The actual URL would look like this:
 
 library-webservice.herokuapp.com/books/10
 
 They both share the same URL, however the difference is in the HTTP request and its impact on the resource identified.
-
-This extends to more complex URL structures. For example to update a book via a PUT request would look like this:
+This extends to more complex URL structures. For example, to update a book via a PUT request would look like this:
  
 library-web-service/books/{book_id}/notes/{note_title}
 
@@ -75,7 +72,7 @@ So if one wanted to change the note entitled "Inspirational" for book record 10 
 
 library-web-service/books/10/notes/Inspirational
 
-In the above example, we want to edit a specific note about a book.  Therefore we visit the /books resource, identify /{book_id} of the book to be changed, visit the /notes of that book and lastly edit the note by its identifier: /{note_title}.
+In the above example, we want to edit a specific note about a book.  Therefore we visit the </books> resource, identify </{book_id}> of the book to be changed, visit the </notes> of that book and lastly edit the note by its identifier: </{note_title}>.
 
 The URL in this example only identifies the resource that will be updated by the PUT request.  The actual contents of that PUT request are included in a JSON object in the body of the HTTP request.
 
