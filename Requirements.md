@@ -79,38 +79,38 @@ The URL in this example only identifies the resource that will be updated by the
 In the case of all URL routes for the library web-service, the URL is only used to identify a resource. The URL itself does not contain the information needed to create or update a resource.
 
 ## Creating and Editing record information with JSON objects
-Records can created or edited via a POST or PUT request(respectively).  These requests must include a valid JSON object in the request body.  
+Records can be created or edited via a POST or PUT request (respectively).  These requests must include a valid JSON object in the request body.  
+
 ### Creating a new resource:
 because there is nothing with which to identify a new resource such as a book, the POST request is performed on the endpoint /books.  
 
-For Example by calling POST on:
+For example by calling POST on:
 
 library-webservice.herokuapp.com/books
 
 The body of the HTTP request will include a JSON object of the new book to be created in books.
 
 ### Editing Existing Records
-In the case of a PUT request the JSON object includes the information to be amended in a given resource. In this case the URL syntax is the same as outlined previously, so that we can identify the correct resource and the HTTP request will include a JSON object with the updated information.
-
+In the case of a PUT request, a JSON object includes the information to be amended for a given resource. In this case the URL syntax is the same as outlined previously, with identifiers included in the URL so that we can identify the correct resource and the HTTP request with a JSON object of the updated information.
 For example, calling PUT on: 
 
 library-webservice.herokuapp.com/books/10/notes/Inspirational
 
-The above URL identifies the book we want to edit and the title of the note we want to change.  With the resource identified, the HTTP request would also include the following JSON in the request body:
+The above URL identifies the book-id we want to edit and the title of the note we want to change.  With the resource identified, the HTTP request would also include the following JSON in the request body:
 
 {
-"note_title":"Inspirational",
 "note":"Updating this note about a great book"
 }
 
-The structure and key names of a valid JSON object are handled via models, which are defined in the API.
+All json objects for POST and Put requests have a pre-defined structure for a valid request.
+The key names and values of a valid JSON object are handled via models, which are defined in the API.
 
 ## JSON Models
 In order to take the guesswork out of what information should be sent or received in a JSON, the library web-service enforces JSON object integrity through the use of models. Models can be found in the API Swagger documentation. Models define the valid JSON structures which the API will either accept in the body of an HTTP request, or will return in the body of the system's response.  
 By default all field elements defined in the model are required, so an HTTP request with a JSON that does not adhere to the Model specifications will return an error.
 
 ## Querying Books
-The /books endpoint is the only resource that allows query strings to be included, in order to facilitate the complex querying outlined in the system specifications.  The following are valid arguments to include in the query string. Any arguments do not match these are disregarded.
+The </books> endpoint is the only resource that allows query strings to be included, in order to facilitate the complex querying outlined in the system specifications.  The following are valid arguments to include in the query string. Any arguments that do not match these are disregarded.
 
 ### Valid Query Arguments
 * title : The title of the book to search for.
